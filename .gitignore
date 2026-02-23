@@ -1,0 +1,19 @@
+# Build artifacts
+/target
+
+# Credentials & secrets (imported via `qs import`)
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*-credentials.json
+*-service-key.json
+*-service-account.json
+.env
+.env.*
+!.env.example
+
+# QuickSetup vault (if synced into repo)
+.quicksetup/
